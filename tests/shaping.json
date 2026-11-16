@@ -1,4 +1,12 @@
 {
+  "harfbuzz": "15.0.0",
+  "uharfbuzz": "0.57.0",
+  "fonts": {
+    "ArefRuqaa-Regular.ttf": "56949b7db00e534ff26f391447d7d9a180917ae3",
+    "ArefRuqaa-Bold.ttf": "ae5a96cd04cda5eaa83c5a76b3109866ad4ea2d5",
+    "ArefRuqaaInk-Regular.ttf": "3bd867eab97d9e1de98956996c26a89659d1150b",
+    "ArefRuqaaInk-Bold.ttf": "cb95603717911bd30568a66aa64a689031549b37"
+  },
   "tests": [
     {
       "only": "ArefRuqaa-Regular.ttf",
@@ -75,7 +83,7 @@
     {
       "only": "ArefRuqaa-Regular.ttf",
       "input": "قق",
-      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+615|twodotshorizontalabove-ar=0@259,677+0|fehDotless-ar.init=0@0,35+390",
+      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+739|twodotshorizontalabove-ar=0@259,909+0|fehDotless-ar.init=0@0,267+390",
       "features": {
         "jalt": 1
       }
@@ -660,7 +668,7 @@
     {
       "only": "ArefRuqaa-Bold.ttf",
       "input": "قق",
-      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+615|twodotshorizontalabove-ar=0@259,677+0|fehDotless-ar.init=0@0,35+390",
+      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+734|twodotshorizontalabove-ar=0@259,911+0|fehDotless-ar.init=0@0,269+390",
       "features": {
         "jalt": 1
       }
@@ -1245,7 +1253,7 @@
     {
       "only": "ArefRuqaaInk-Regular.ttf",
       "input": "قق",
-      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+615|twodotshorizontalabove-ar=0@259,677+0|fehDotless-ar.init=0@0,35+390",
+      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+739|twodotshorizontalabove-ar=0@259,909+0|fehDotless-ar.init=0@0,267+390",
       "features": {
         "jalt": 1
       }
@@ -1830,7 +1838,7 @@
     {
       "only": "ArefRuqaaInk-Bold.ttf",
       "input": "قق",
-      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+615|twodotshorizontalabove-ar=0@259,677+0|fehDotless-ar.init=0@0,35+390",
+      "expectation": "twodotshorizontalabove-ar=1@747,589+0|qafDotless-ar.fina.jalt=1+734|twodotshorizontalabove-ar=0@259,911+0|fehDotless-ar.init=0@0,269+390",
       "features": {
         "jalt": 1
       }
